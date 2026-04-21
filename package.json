@@ -1,0 +1,24 @@
+{
+  "name": "m3-calidad---actividad---puebas-unitarias",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SpriteWizard/M3-Calidad---Actividad---Puebas-Unitarias.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SpriteWizard/M3-Calidad---Actividad---Puebas-Unitarias/issues"
+  },
+  "homepage": "https://github.com/SpriteWizard/M3-Calidad---Actividad---Puebas-Unitarias#readme",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
